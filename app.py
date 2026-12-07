@@ -1996,14 +1996,10 @@ StreakLab/
 
 st.divider()
 
-st.markdown("""
+st.html("""
 <div class="footer">
-
     🔥 StreakLab © 2026<br>
-
     Mehmet Berat Sıdal<br>
-
     Discipline. Consistency. Growth.
-
 </div>
-""", unsafe_allow_html=True)
+""")
