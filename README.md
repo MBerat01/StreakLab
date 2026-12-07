@@ -13,6 +13,8 @@ performance analysis application.
 ![Tests](https://img.shields.io/badge/Unit%20Tests-28%2F28-brightgreen)
 ![Version](https://img.shields.io/badge/Version-1.0-orange)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streaklab.streamlit.app)
+
 ---
 
 ## 📖 About the Project
@@ -31,6 +33,16 @@ Elective Computer Programming course at Hacettepe
 University, Department of Statistics.
 
 ---
+
+## 🚀 Live Demo
+
+Experience StreakLab directly in your browser without installing anything.
+
+**[Launch StreakLab](https://streaklab.streamlit.app)**
+
+> Note: The live application is a demonstration version. Data is shared
+> between visitors, and permanent storage is not guaranteed.
+
 
 ## ✨ Key Features
 
